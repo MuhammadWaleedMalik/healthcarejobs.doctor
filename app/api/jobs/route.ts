@@ -21,7 +21,7 @@ export async function GET() {
 // POST /api/jobs — employer creates job
 export async function POST(req: Request) {
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session) return NextResponse.json({ error: 'Unauthorized.' }, { status: 401 });
     if (session.role !== 'Employer') return NextResponse.json({ error: 'Only employers can post jobs.' }, { status: 403 });
 

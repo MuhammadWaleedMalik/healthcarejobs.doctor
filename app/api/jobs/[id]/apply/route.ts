@@ -5,9 +5,10 @@ import Job from '@/lib/models/Job';
 import { getSession } from '@/lib/auth';
 
 // POST /api/jobs/[id]/apply — seeker applies
-export async function POST(req: Request, { params }: { params: { id: string } }) {
+export async function POST(req: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session) return NextResponse.json({ error: 'Please log in to apply.' }, { status: 401 });
     if (session.role !== 'JobSeeker') return NextResponse.json({ error: 'Only job seekers can apply.' }, { status: 403 });
 

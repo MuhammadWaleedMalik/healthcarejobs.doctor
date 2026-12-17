@@ -4,9 +4,10 @@ import User from '@/lib/models/User';
 import { getSession } from '@/lib/auth';
 
 // PATCH /api/admin/users/[id] — ban or restore
-export async function PATCH(req: Request, { params }: { params: { id: string } }) {
+export async function PATCH(req: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session || session.role !== 'Admin') return NextResponse.json({ error: 'Forbidden.' }, { status: 403 });
 
     await connectDB();
@@ -27,9 +28,10 @@ export async function PATCH(req: Request, { params }: { params: { id: string } }
 }
 
 // DELETE /api/admin/users/[id] — hard delete user
-export async function DELETE(_: Request, { params }: { params: { id: string } }) {
+export async function DELETE(_: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session || session.role !== 'Admin') return NextResponse.json({ error: 'Forbidden.' }, { status: 403 });
 
     await connectDB();

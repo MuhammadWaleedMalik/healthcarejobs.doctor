@@ -6,7 +6,7 @@ import { getSession } from '@/lib/auth';
 // PATCH /api/seeker/profile — update seeker profile
 export async function PATCH(req: Request) {
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session || session.role !== 'JobSeeker') return NextResponse.json({ error: 'Forbidden.' }, { status: 403 });
 
     await connectDB();

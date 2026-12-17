@@ -7,7 +7,7 @@ import { getSession } from '@/lib/auth';
 // GET /api/employer/jobs — employer's own jobs with application count
 export async function GET() {
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session || session.role !== 'Employer') return NextResponse.json({ error: 'Forbidden.' }, { status: 403 });
 
     await connectDB();

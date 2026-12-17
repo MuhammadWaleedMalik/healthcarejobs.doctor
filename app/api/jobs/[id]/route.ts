@@ -5,7 +5,8 @@ import Application from '@/lib/models/Application';
 import { getSession } from '@/lib/auth';
 
 // GET /api/jobs/[id]
-export async function GET(_: Request, { params }: { params: { id: string } }) {
+export async function GET(_: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
     await connectDB();
     const job = await Job.findById(params.id).populate('employerId', 'name companyName email');
@@ -18,9 +19,10 @@ export async function GET(_: Request, { params }: { params: { id: string } }) {
 }
 
 // PATCH /api/jobs/[id] — employer updates their job
-export async function PATCH(req: Request, { params }: { params: { id: string } }) {
+export async function PATCH(req: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session) return NextResponse.json({ error: 'Unauthorized.' }, { status: 401 });
 
     await connectDB();
@@ -46,9 +48,10 @@ export async function PATCH(req: Request, { params }: { params: { id: string } }
 }
 
 // DELETE /api/jobs/[id] — employer/admin can delete
-export async function DELETE(_: Request, { params }: { params: { id: string } }) {
+export async function DELETE(_: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session) return NextResponse.json({ error: 'Unauthorized.' }, { status: 401 });
 
     await connectDB();

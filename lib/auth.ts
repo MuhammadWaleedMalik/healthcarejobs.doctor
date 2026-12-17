@@ -23,9 +23,9 @@ export function verifyToken(token: string): JWTPayload | null {
   }
 }
 
-export function getSession(): JWTPayload | null {
+export async function getSession(): Promise<JWTPayload | null> {
   try {
-    const cookieStore = cookies();
+    const cookieStore = await cookies();
     const token = cookieStore.get(COOKIE_NAME)?.value;
     if (!token) return null;
     return verifyToken(token);

@@ -5,7 +5,7 @@ import User from '@/lib/models/User';
 
 export async function GET() {
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session) {
       return NextResponse.json({ user: null }, { status: 200 });
     }

@@ -5,9 +5,10 @@ import Job from '@/lib/models/Job';
 import { getSession } from '@/lib/auth';
 
 // PATCH /api/applications/[id] — employer accepts/rejects; seeker can also update status to Deleted
-export async function PATCH(req: Request, { params }: { params: { id: string } }) {
+export async function PATCH(req: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session) return NextResponse.json({ error: 'Unauthorized.' }, { status: 401 });
 
     await connectDB();
@@ -58,9 +59,10 @@ export async function PATCH(req: Request, { params }: { params: { id: string } }
 }
 
 // DELETE /api/applications/[id] — seeker deletes
-export async function DELETE(_: Request, { params }: { params: { id: string } }) {
+export async function DELETE(_: Request, { params: routeParams }: { params: Promise<{ id: string }> }) {
+  const params = await routeParams;
   try {
-    const session = getSession();
+    const session = await getSession();
     if (!session) return NextResponse.json({ error: 'Unauthorized.' }, { status: 401 });
 
     await connectDB();
