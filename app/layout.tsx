@@ -7,8 +7,10 @@ import { Toaster } from 'sonner';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
+  icons: {"icon":"/healthcarejobs.png"},
+
   metadataBase: new URL('https://healthecareer.com'),
-  title: 'Health eCareers — Healthcare Jobs',
+  title: "healthcarejobs",
   description: 'Find top healthcare jobs. Connecting physicians, nurses, and allied health professionals with premier opportunities nationwide.',
   openGraph: {
     title: 'Health eCareers',
