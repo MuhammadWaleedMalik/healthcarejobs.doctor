@@ -97,7 +97,7 @@ export default function PartnersPage() {
               <Link href="/about" className="inline-flex items-center gap-2 px-8 py-4 bg-white text-teal-700 rounded-xl font-bold hover:bg-teal-50 transition-all shadow-lg">
                 Learn About Us <ArrowRight className="w-4 h-4" />
               </Link>
-              <a href="mailto:healthcarejobs@info.com" className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white text-white rounded-xl font-bold hover:bg-white/10 transition-all">
+              <a href="mailto:contact@healthcarejobs.invalid" className="inline-flex items-center gap-2 px-8 py-4 border-2 border-white text-white rounded-xl font-bold hover:bg-white/10 transition-all">
                 Contact Partnership Team
               </a>
             </div>
