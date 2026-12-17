@@ -77,7 +77,7 @@ export default function FooterLinks() {
             </h3>
             <ul className="space-y-2 text-sm">
               <li><Link href="/about" className="text-gray-600 hover:text-teal-600">Mission & Vision</Link></li>
-              <li><Link href="/about/contact" className="text-gray-600 hover:text-teal-600">Healthcare Contact Us</Link></li>
+              <li><Link href="/contact" className="text-gray-600 hover:text-teal-600">Healthcare Contact Us</Link></li>
               <li><Link href="/help" className="text-gray-600 hover:text-teal-600">Help Center</Link></li>
               <li><Link href="/blog" className="text-gray-600 hover:text-teal-600">Evergreen Health Insights</Link></li>
               <li><Link href="/research" className="text-gray-600 hover:text-teal-600">Jobs and Specialty Research</Link></li>
