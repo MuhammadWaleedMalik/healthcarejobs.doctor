@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: "healthcarejobs",
   description: 'Find top healthcare jobs. Connecting physicians, nurses, and allied health professionals with premier opportunities nationwide.',
   openGraph: {
-    title: 'Health eCareers',
+    title: 'HealthcareJobs',
     description: 'Top healthcare jobs added every day.',
     images: [{ url: 'https://bolt.new/static/og_default.png' }],
   },

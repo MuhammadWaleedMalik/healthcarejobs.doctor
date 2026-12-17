@@ -16,7 +16,7 @@ const partners = [
 
 const benefits = [
   { title: 'Expanded Reach', desc: 'Access our network of over 2 million healthcare professionals seeking career opportunities.', icon: Users },
-  { title: 'Credibility Boost', desc: 'Partnership with Health eCareers signals your commitment to excellence in healthcare staffing.', icon: Star },
+  { title: 'Credibility Boost', desc: 'Partnership with HealthcareJobs signals your commitment to excellence in healthcare staffing.', icon: Star },
   { title: 'Co-Marketing Opportunities', desc: 'Joint events, newsletters, and digital campaigns to amplify your brand.', icon: Handshake },
   { title: 'Research Collaboration', desc: 'Access salary benchmarks, market data, and talent trend reports.', icon: Award },
 ];
@@ -34,7 +34,7 @@ export default function PartnersPage() {
             </div>
             <h1 className="text-4xl lg:text-6xl font-bold mb-6">Our Premier Partners</h1>
             <p className="text-teal-200 text-lg max-w-3xl mx-auto mb-10">
-              Health eCareers partners with leading healthcare associations and organizations to deliver unparalleled career resources and opportunities to medical professionals nationwide.
+              HealthcareJobs partners with leading healthcare associations and organizations to deliver unparalleled career resources and opportunities to medical professionals nationwide.
             </p>
             <div className="flex justify-center gap-12">
               {[{ value: '50+', label: 'Partner Organizations' }, { value: '2M+', label: 'Professionals Reached' }, { value: '15+', label: 'Years Connecting' }].map(s => (
@@ -71,7 +71,7 @@ export default function PartnersPage() {
         <section className="py-16 bg-gradient-to-b from-gray-50 to-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold text-gray-900 text-center mb-4">Benefits of Partnership</h2>
-            <p className="text-gray-500 text-center mb-12 max-w-2xl mx-auto">Joining forces with Health eCareers means gaining access to resources, audiences, and tools that accelerate your mission.</p>
+            <p className="text-gray-500 text-center mb-12 max-w-2xl mx-auto">Joining forces with HealthcareJobs means gaining access to resources, audiences, and tools that accelerate your mission.</p>
             <div className="grid md:grid-cols-2 gap-6">
               {benefits.map(b => (
                 <div key={b.title} className="flex gap-5 p-6 bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md transition-all">

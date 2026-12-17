@@ -36,11 +36,11 @@ export default function AboutSection() {
 
           <div className="space-y-4">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900">
-              About Health eCareers
+              About HealthcareJobs
             </h2>
             <div className="space-y-4 text-gray-700">
               <p className="leading-relaxed">
-                Health eCareers exists to assist those who seek to advance their career, by connecting physicians, advanced practitioners, and nurses with meaningful opportunities at premier healthcare organizations who help generate the very rewards and benefits that make the healthcare profession a lucrative, stable, and fulfilling profession and a career choice we all admire.
+                HealthcareJobs exists to assist those who seek to advance their career, by connecting physicians, advanced practitioners, and nurses with meaningful opportunities at premier healthcare organizations who help generate the very rewards and benefits that make the healthcare profession a lucrative, stable, and fulfilling profession and a career choice we all admire.
               </p>
               <p className="leading-relaxed">
                 APPLY today, review offered unsolicited career resources including job boards, check, salary insights, and more. Plus access for healthcare recruiters, physicians, and providers. Through the extensive professional library network of healthcare partners, medical communities, hospitals, health systems, and subspecialties, we strive to make the future with one maneuver.

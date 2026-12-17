@@ -53,7 +53,7 @@ export default function JobCategoriesSection() {
           <p className="text-center text-gray-700 text-lg">
             Looking to post a job?{' '}
             <Link href="/post-job" className="text-teal-600 hover:text-teal-700 font-semibold underline">
-              Visit the Health eCareers employer site.
+              Visit the HealthcareJobs employer site.
             </Link>
           </p>
         </div>

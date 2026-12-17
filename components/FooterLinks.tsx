@@ -73,7 +73,7 @@ export default function FooterLinks() {
 
           <div>
             <h3 className="font-bold text-gray-900 mb-4 text-sm uppercase tracking-wide">
-              Health eCareers
+              HealthcareJobs
             </h3>
             <ul className="space-y-2 text-sm">
               <li><Link href="/about" className="text-gray-600 hover:text-teal-600">Mission & Vision</Link></li>

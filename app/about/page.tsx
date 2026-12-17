@@ -36,9 +36,9 @@ export default function AboutPage() {
                 <div className="inline-flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full text-sm font-semibold mb-6">
                   <Heart className="w-4 h-4 fill-current" /> Our Story
                 </div>
-                <h1 className="text-4xl lg:text-5xl font-bold mb-6">About Health eCareers</h1>
+                <h1 className="text-4xl lg:text-5xl font-bold mb-6">About HealthcareJobs</h1>
                 <p className="text-teal-100 text-lg leading-relaxed mb-8">
-                  Health eCareers was founded with a singular mission: to connect the brightest minds in healthcare with the opportunities that allow them to make the greatest impact on patient lives.
+                  HealthcareJobs was founded with a singular mission: to connect the brightest minds in healthcare with the opportunities that allow them to make the greatest impact on patient lives.
                 </p>
                 <Link href="/job-search" className="inline-flex items-center gap-2 px-8 py-4 bg-white text-teal-700 rounded-xl font-bold hover:bg-teal-50 transition-all shadow-lg">
                   Explore Opportunities <ArrowRight className="w-4 h-4" />
@@ -67,7 +67,7 @@ export default function AboutPage() {
                 </div>
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Connecting Healthcare's Best Talent With Exceptional Opportunities</h2>
                 <div className="space-y-4 text-gray-600">
-                  <p className="leading-relaxed">Health eCareers exists to assist those who seek to advance their career, by connecting physicians, advanced practitioners, and nurses with meaningful opportunities at premier healthcare organizations.</p>
+                  <p className="leading-relaxed">HealthcareJobs exists to assist those who seek to advance their career, by connecting physicians, advanced practitioners, and nurses with meaningful opportunities at premier healthcare organizations.</p>
                   <p className="leading-relaxed">We help generate the rewards and benefits that make the healthcare profession a lucrative, stable, and fulfilling career — a profession we all admire and depend upon.</p>
                 </div>
                 <div className="mt-8 space-y-3">
@@ -138,7 +138,7 @@ export default function AboutPage() {
         <section className="py-16 bg-gradient-to-br from-teal-700 to-blue-800 text-white">
           <div className="max-w-4xl mx-auto px-4 text-center">
             <Heart className="w-12 h-12 text-teal-300 mx-auto mb-4 fill-current" />
-            <h2 className="text-3xl font-bold mb-4">Ready to Join Health eCareers?</h2>
+            <h2 className="text-3xl font-bold mb-4">Ready to Join HealthcareJobs?</h2>
             <p className="text-teal-200 text-lg mb-8">Whether you're a healthcare professional seeking your next opportunity or an employer looking for exceptional talent — we're here for you.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/signup" className="inline-flex items-center gap-2 px-8 py-4 bg-white text-teal-700 rounded-xl font-bold hover:bg-teal-50 transition-all shadow-lg">
